@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Destinations — Explore Dawei</title>
+    <style type="text/css">
+        /* Basic Reset and Sticky Footer Setup */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Sans-Serif;
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            color: #333;
+        }
+
+        /* Header Styles */
+        header {
+            background: #2e4a31;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        /* Main Layout (Flexbox) */
+        #wrapper {
+            display: flex;
+            flex: 1;
+            flex-direction: column;
+        }
+
+        /* Sidebar Styling */
+        #nav {
+            background: #eee;
+            width: 100%;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        #nav h3 { margin-top: 0; }
+        #nav ul { list-style: none; padding: 0; }
+        #nav ul li { margin-bottom: 10px; }
+        #nav ul a { color: darkgreen; text-decoration: none; font-weight: bold; }
+        #nav ul a:hover { text-decoration: underline; }
+
+        /* Main Content Styling */
+        #content {
+            flex: 1;
+            padding: 20px;
+        }
+
+        /* --- Destinations Grid Styles --- */
+        .destinations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.2s;
+            background: #fff;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-body {
+            padding: 15px;
+        }
+
+        .card-body h3 {
+            margin: 0 0 10px 0;
+            color: #2e4a31;
+        }
+
+        .card-body p {
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #2e4a31;
+            color: white;
+            padding: 8px 15px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 0.85rem;
+        }
+
+        /* Footer Styles */
+        footer {
+            background: #333;
+            color: #ccc;
+            text-align: center;
+            padding: 15px;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Breakpoint: Desktop */
+        @media (min-width: 768px) {
+            #wrapper {
+                flex-direction: row;
+            }
+
+            #nav {
+                width: 250px;
+                border-right: 1px solid #ddd;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Explore Dawei</h1>
+    </header>
+
+    <div id="wrapper">
+        <nav id="nav">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="hotels.html">Best Hotels</a></li>
+                <li><a href="travel_tips.html">Travel Tips</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            
+            <h3>Resources</h3>
+            <ul>
+                <li><a href="maps.html">Maps</a></li>
+                <li><a href="weather.html">Weather</a></li>
+            </ul>
+        </nav>
+
+        <main id="content">
+            <h2>Top Destinations</h2>
+            <p>Discover the most breathtaking beaches and hidden gems around Dawei.</p>
+            
+            <div class="destinations-grid">
+                <article class="card">
+                    <img src="https://via.placeholder.com/400x250" alt="Maungmagan Beach">
+                    <div class="card-body">
+                        <h3>Maungmagan Beach</h3>
+                        <p>The most popular beach in the area, famous for its seafood and stunning sunset views.</p>
+                        <a href="#" class="btn">Learn More</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="https://via.placeholder.com/400x250" alt="Grandfather Beach">
+                    <div class="card-body">
+                        <h3>Grandfather Beach</h3>
+                        <p>A massive, pristine white-sand beach that offers complete tranquility and crystal clear water.</p>
+                        <a href="#" class="btn">Learn More</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="https://via.placeholder.com/400x250" alt="Sin Htauk Beach">
+                    <div class="card-body">
+                        <h3>Sin Htauk Beach</h3>
+                        <p>A hidden eco-paradise tucked away in a private cove, ideal for nature lovers.</p>
+                        <a href="#" class="btn">Learn More</a>
+                    </div>
+                </article>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Travel Guide. Created with care for explorers.</p>
+    </footer>
+
+</body>
+</html>

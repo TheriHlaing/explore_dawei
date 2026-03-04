@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Maps — Explore Dawei</title>
+    <style type="text/css">
+        /* Base Styles (Matching your theme) */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Sans-Serif;
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            color: #333;
+        }
+
+        header {
+            background: #2e4a31;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        #wrapper {
+            display: flex;
+            flex: 1;
+            flex-direction: column;
+        }
+
+        #nav {
+            background: #eee;
+            width: 100%;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        #nav h3 { margin-top: 0; }
+        #nav ul { list-style: none; padding: 0; }
+        #nav ul li { margin-bottom: 10px; }
+        #nav ul a { color: darkgreen; text-decoration: none; font-weight: bold; }
+
+        #content {
+            flex: 1;
+            padding: 20px;
+        }
+
+        /* --- Map Page Specific Styles --- */
+        .map-container {
+            position: relative;
+            width: 100%;
+            height: 450px;
+            background: #e0e0e0;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 20px;
+            border: 2px solid #2e4a31;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .poi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .poi-card {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 5px;
+            border-bottom: 3px solid #2e4a31;
+        }
+
+        .poi-card h4 {
+            margin: 0 0 5px 0;
+            color: #2e4a31;
+        }
+
+        .poi-card p {
+            font-size: 0.85rem;
+            margin: 0;
+        }
+
+        /* Footer Styles */
+        footer {
+            background: #333;
+            color: #ccc;
+            text-align: center;
+            padding: 15px;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Breakpoint */
+        @media (min-width: 768px) {
+            #wrapper { flex-direction: row; }
+            #nav { width: 250px; border-right: 1px solid #ddd; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Explore Dawei</h1>
+    </header>
+
+    <div id="wrapper">
+        <nav id="nav">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="hotels.html">Best Hotels</a></li>
+                <li><a href="tips.html">Travel Tips</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            
+            <h3>Resources</h3>
+            <ul>
+                <li><a href="maps.html">Maps</a></li>
+                <li><a href="weather.html">Weather</a></li>
+            </ul>
+        </nav>
+
+        <main id="content">
+            <h2>Interactive Map</h2>
+            <p>Locate the best beaches, landmarks, and transport hubs in the Dawei region.</p>
+            
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d123512.3456789!2d98.19!3d14.08!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30e4618a8037346d%3A0xe542617f65403061!2sDawei%2C%20Myanmar!5e0!3m2!1sen!2s!4v1234567890" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+
+            <h3>Points of Interest</h3>
+            <div class="poi-grid">
+                <div class="poi-card">
+                    <h4>📍 Dawei Airport</h4>
+                    <p>Central transport hub for domestic flights.</p>
+                </div>
+                <div class="poi-card">
+                    <h4>🏖️ Maungmagan</h4>
+                    <p>The main beach area, 12km from town center.</p>
+                </div>
+                <div class="poi-card">
+                    <h4>⛩️ Shwe Taung Zar</h4>
+                    <p>The main pagoda and cultural landmark of the city.</p>
+                </div>
+                <div class="poi-card">
+                    <h4>🚌 Main Bus Station</h4>
+                    <p>Connections to Yangon and Myeik.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Travel Guide. Created with care for explorers.</p>
+    </footer>
+
+</body>
+</html>

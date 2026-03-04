@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Travel Tips — Explore Dawei</title>
+    <style type="text/css">
+        /* Basic theme styles */
+        body { margin: 0; font-family: Sans-Serif; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; color: #333; }
+        header { background: #2e4a31; color: white; padding: 1rem; text-align: center; }
+        #wrapper { display: flex; flex: 1; flex-direction: column; }
+        #nav { background: #eee; width: 100%; padding: 20px; box-sizing: border-box; }
+        #nav ul { list-style: none; padding: 0; }
+        #nav ul li { margin-bottom: 10px; }
+        #nav ul a { color: darkgreen; text-decoration: none; font-weight: bold; }
+        #content { flex: 1; padding: 20px; }
+
+        /* --- Accordion Styles --- */
+        details {
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            padding: 10px;
+            background: #fafafa;
+        }
+        summary {
+            font-weight: bold;
+            cursor: pointer;
+            color: #2e4a31;
+            padding: 5px;
+        }
+        summary:hover { text-decoration: underline; }
+        details[open] { background: #fff; border-left: 5px solid #2e4a31; }
+
+        footer { background: #333; color: #ccc; text-align: center; padding: 15px; font-size: 0.9rem; }
+
+        @media (min-width: 768px) {
+            #wrapper { flex-direction: row; }
+            #nav { width: 250px; border-right: 1px solid #ddd; }
+        }
+    </style>
+</head>
+
+<body>
+    <header><h1>Explore Dawei</h1></header>
+
+    <div id="wrapper">
+        <nav id="nav">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="hotels.html">Best Hotels</a></li>
+                <li><a href="#">Travel Tips</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </nav>
+
+        <main id="content">
+            <h2>Essential Travel Tips</h2>
+            <p>Make the most of your trip to Dawei with these helpful insights.</p>
+
+            <details>
+                <summary>Best Time to Visit</summary>
+                <p>The best time to visit Dawei is between November and February, when the weather is dry and sunny. </p>
+            </details>
+
+            <details>
+                <summary>What to Pack</summary>
+                <p>Lightweight clothing, sunscreen, comfortable walking shoes, and a reusable water bottle are absolute essentials for coastal exploring. </p>
+            </details>
+
+            <details>
+                <summary>Local Etiquette</summary>
+                <p>Always dress modestly when visiting local temples and ask for permission before taking photographs of locals. A friendly smile goes a long way! </p>
+            </details>
+        </main>
+    </div>
+
+    <footer><p>&copy; 2026 Travel Guide. Created with care for explorers.</p></footer>
+</body>
+</html>
